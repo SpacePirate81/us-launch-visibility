@@ -115,9 +115,10 @@ function sitePopup(p: SiteProps): string {
 }
 
 /** Where each permanent label sits. The planned LC-39A pin is about 12 km from the Cape Canaveral pin,
- *  so its label goes above the pins while the Cape Canaveral label stays to the right. */
+ *  so its label goes above the pins while the Cape Canaveral label stays to the right. The Starbase,
+ *  Louisiana label sits to the left of its pin, so it doesn't run east over the LC-39A label. */
 type Side = 'left' | 'right' | 'top';
-const LABEL_SIDE: Record<string, Side> = { 'lc39a-starship': 'top' };
+const LABEL_SIDE: Record<string, Side> = { 'lc39a-starship': 'top', 'starbase-louisiana': 'left' };
 const LABEL_OFFSET: Record<Side, [number, number]> = { left: [-12, 0], right: [12, 0], top: [0, -16] };
 
 export function siteLayer(data: SiteCollection, mode: Mode): L.LayerGroup {

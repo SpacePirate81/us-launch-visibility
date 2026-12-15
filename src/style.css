@@ -10,7 +10,7 @@ html, body { margin: 0; height: 100%; font-family: Inter, system-ui, -apple-syst
   background: rgba(255, 255, 255, 0.92); border: none; border-radius: 6px; padding: 4px 8px; box-shadow: none;
 }
 .site-label::before { display: none; }
-#map.labels-off .site-label { display: none; }
+#map.labels-off .site-label { visibility: hidden; } /* hidden, not removed, so each label keeps its size and is placed correctly when it shows */
 .site-label-strong { color: #000; }
 .tag-sub { font-weight: 600; }
 #map.twilight .site-label { color: #FFF; background: rgba(38, 45, 61, 0.92); }
