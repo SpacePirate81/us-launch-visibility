@@ -1,0 +1,199 @@
+{
+ "type": "FeatureCollection",
+ "name": "us-launch-sites",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.57,
+     34.73
+    ]
+   },
+   "properties": {
+    "id": "vandenberg",
+    "name": "Vandenberg",
+    "location_source": "Rounded map point near the launch complexes, not a surveyed pad position",
+    "status": "active",
+    "vehicle": "Falcon 9",
+    "vehicle_height_m": 70,
+    "flight": "OneWeb 21, Dec 7, 2026, SLC-4E",
+    "source": "SpaceX webcast telemetry (spacex.com/launches)",
+    "vehicle_height_source": "spacex.com/vehicles/falcon-9",
+    "color_day": "#1E8C74",
+    "color_twilight": "#34C3A0",
+    "maxq_altitude_m": 9800,
+    "meco_altitude_m": 55100,
+    "lastburn_altitude_m": 178000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.16,
+     26.0
+    ]
+   },
+   "properties": {
+    "id": "starbase",
+    "name": "Starbase",
+    "location_source": "Rounded map point near the launch complexes, not a surveyed pad position",
+    "status": "active",
+    "vehicle": "Starship",
+    "vehicle_height_m": 124,
+    "flight": "Starship Flight 15, Nov 13, 2026, Pad 2, Starbase, Texas",
+    "source": "SpaceX webcast telemetry (spacex.com/launches/starship-flight-15)",
+    "vehicle_height_source": "spacex.com/vehicles/starship",
+    "color_day": "#7E57B5",
+    "color_twilight": "#A884E8",
+    "maxq_altitude_m": 7500,
+    "meco_altitude_m": 55900,
+    "lastburn_altitude_m": 162000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.6,
+     28.5
+    ]
+   },
+   "properties": {
+    "id": "cape-canaveral",
+    "name": "Cape Canaveral",
+    "location_source": "Rounded map point near the launch complexes, not a surveyed pad position",
+    "status": "active",
+    "vehicle": "Falcon 9",
+    "vehicle_height_m": 70,
+    "flight": "MDA CHORUS, Dec 4, 2026, SLC-40",
+    "source": "SpaceX webcast telemetry (spacex.com/launches/mdachorus)",
+    "vehicle_height_source": "spacex.com/vehicles/falcon-9",
+    "color_day": "#D2691E",
+    "color_twilight": "#F28C3A",
+    "maxq_altitude_m": 10600,
+    "meco_altitude_m": 55100,
+    "lastburn_altitude_m": 167000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.48,
+     37.84
+    ]
+   },
+   "properties": {
+    "id": "wallops",
+    "name": "Wallops",
+    "location_source": "Rounded map point near the launch complexes, not a surveyed pad position",
+    "status": "active",
+    "vehicle": "Electron",
+    "vehicle_height_m": 18,
+    "flight": "Night Owls Never Sleep, Nov 27, 2026 (NZDT), Launch Complex 1, New Zealand",
+    "source": "Rocket Lab webcast telemetry and mission control callouts",
+    "flight_note": "Latest orbital Electron flight; recent Wallops Launch Complex 2 flights are suborbital",
+    "vehicle_height_source": "rocketlabcorp.com/launch/electron",
+    "color_day": "#B83A4B",
+    "color_twilight": "#EE5E73",
+    "maxq_altitude_m": 11000,
+    "meco_altitude_m": 66000,
+    "lastburn_altitude_m": 189000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.6038,
+     28.6079
+    ]
+   },
+   "properties": {
+    "id": "lc39a-starship",
+    "name": "LC-39A Starship",
+    "status": "planned",
+    "vehicle": "Starship",
+    "vehicle_height_m": 124,
+    "location_source": "NASA HAER FL-8-11-F, UTM zone 17, 538713 E, 3164403 N (datum not stated; read as NAD27)",
+    "pad_elevation": "48 ft (NASA HAER FL-8-11-F); 20 ft (USGS 100 m elevation grid)",
+    "status_source": "FAA Record of Decision for Starship at LC-39A, Jan 2026",
+    "flight": "Starship Flight 15, Nov 13, 2026, Pad 2, Starbase, Texas",
+    "source": "SpaceX webcast telemetry (spacex.com/launches/starship-flight-15)",
+    "vehicle_height_source": "spacex.com/vehicles/starship",
+    "color_day": "#D2691E",
+    "color_twilight": "#F28C3A",
+    "maxq_altitude_m": 7500,
+    "meco_altitude_m": 55900,
+    "lastburn_altitude_m": 162000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.4531922,
+     29.6466076
+    ]
+   },
+   "properties": {
+    "id": "starbase-louisiana",
+    "name": "Starbase, Louisiana",
+    "status": "planned",
+    "vehicle": "Starship",
+    "vehicle_height_m": 124,
+    "location_source": "USGS GNIS 543568, Pecan Island populated place, Vermilion Parish (pad coordinates not found)",
+    "pad_elevation": "3 m (10 ft) (USGS 100 m elevation grid at the Pecan Island point)",
+    "status_source": "Louisiana Economic Development release, Aug 25, 2026: construction 2027, first launch as soon as 2029",
+    "flight": "Starship Flight 15, Nov 13, 2026, Pad 2, Starbase, Texas",
+    "source": "SpaceX webcast telemetry (spacex.com/launches/starship-flight-15)",
+    "vehicle_height_source": "spacex.com/vehicles/starship",
+    "color_day": "#7E57B5",
+    "color_twilight": "#A884E8",
+    "maxq_altitude_m": 7500,
+    "meco_altitude_m": 55900,
+    "lastburn_altitude_m": 162000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.97,
+     32.99
+    ]
+   },
+   "properties": {
+    "id": "spaceport-america",
+    "name": "Spaceport America",
+    "note": "Suborbital only",
+    "status": "suborbital"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -152.34,
+     57.43
+    ]
+   },
+   "properties": {
+    "id": "kodiak",
+    "name": "Kodiak, Alaska",
+    "note": "Pacific Spaceport Complex",
+    "status": "no-rings"
+   }
+  }
+ ]
+}

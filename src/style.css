@@ -1,0 +1,69 @@
+html, body { margin: 0; height: 100%; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+#map { position: absolute; inset: 0; background: #A9C6DA; }
+#map.twilight { background: #141B28; }
+
+/* Twilight: darken the OpenStreetMap tiles only; rings, relief and labels keep their colors. */
+#map.twilight .osm-tiles { filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.6); }
+
+.site-label {
+  font-size: 16px; font-weight: 700; line-height: 1.2; color: #2B2B2B;
+  background: rgba(255, 255, 255, 0.92); border: none; border-radius: 6px; padding: 4px 8px; box-shadow: none;
+}
+.site-label::before { display: none; }
+#map.labels-off .site-label { display: none; }
+.site-label-strong { color: #000; }
+.tag-sub { font-weight: 600; }
+#map.twilight .site-label { color: #FFF; background: rgba(38, 45, 61, 0.92); }
+#map.twilight .site-label-strong { color: #000; background: rgba(255, 255, 255, 0.95); }
+
+/* Contour lines: a lighter tan on the dark twilight map so they stay visible. */
+#map.twilight path.contour { stroke: #C9B48F; stroke-opacity: 0.75; }
+.contour-label { font-size: 14px; font-weight: 600; }
+
+.mode-switch { display: flex; overflow: hidden; }
+.mode-btn {
+  min-width: 96px; min-height: 44px; font: inherit; font-weight: 600; font-size: 16px; line-height: 1;
+  border: 0; background: #FFF; color: #2B2B2B; cursor: pointer;
+}
+.mode-btn + .mode-btn { border-left: 1px solid #CCC; }
+.mode-btn[aria-pressed='true'] { background: #2B2B2B; color: #FFF; }
+
+.legend {
+  background: rgba(255, 255, 255, 0.94); color: #2B2B2B; border-radius: 8px; padding: 10px 12px;
+  font-size: 15px; line-height: 1.5; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); max-width: 300px;
+}
+#map.twilight .legend { background: rgba(38, 45, 61, 0.94); color: #FFF; }
+.lg-sites { display: grid; grid-template-columns: auto auto; column-gap: 12px; margin-bottom: 4px; }
+.lg-row { display: flex; align-items: center; gap: 8px; }
+.lg-row span { display: inline-block; width: 18px; height: 18px; box-sizing: border-box; flex: none; }
+.lg-site { border-radius: 50%; background: var(--c); border: 2px solid #FFF; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25); }
+.lg-fill { background: rgba(43, 43, 43, 0.3); border: 2px solid currentColor; }
+#map.twilight .lg-fill { background: rgba(255, 255, 255, 0.3); }
+.lg-ring { border: 3px solid currentColor; }
+.lg-dash { border: 3px dashed currentColor; }
+.lg-planned { border-radius: 50%; background: #FFF; border: 3.5px solid #6E6E6E; }
+.lg-note { font-size: 13px; margin-top: 4px; opacity: 0.85; line-height: 1.35; }
+
+/* 44 px tap targets */
+.leaflet-touch .leaflet-bar a, .leaflet-bar a { width: 44px; height: 44px; line-height: 44px; font-size: 24px; }
+.leaflet-control-layers-toggle { width: 44px; height: 44px; }
+.leaflet-control-layers label { font-size: 15px; }
+.leaflet-control-layers label > span, .leaflet-control-layers label > div { display: flex; align-items: center; min-height: 44px; gap: 6px; }
+.leaflet-control-layers-selector { width: 20px; height: 20px; margin: 0; }
+.leaflet-control-scale-line { font-size: 13px; }
+
+.pop h3 { margin: 0 28px 6px 0; font-size: 16px; }
+.pop table { border-collapse: collapse; font-size: 14px; }
+.pop th { text-align: left; vertical-align: top; padding: 2px 8px 2px 0; white-space: nowrap; }
+.pop td { padding: 2px 0; overflow-wrap: anywhere; }
+.leaflet-container a.leaflet-popup-close-button { width: 36px; height: 36px; font-size: 28px; line-height: 34px; }
+.load-error { padding: 24px; font-size: 16px; color: #B83A4B; }
+
+@media (max-width: 600px) {
+  .legend { font-size: 13px; line-height: 1.4; padding: 8px 10px; max-width: 230px; }
+  .lg-row span { width: 15px; height: 15px; }
+  .lg-note { font-size: 12px; }
+  .site-label { font-size: 14px; }
+  .mode-btn { min-width: 84px; font-size: 15px; }
+  .pop th { white-space: normal; }
+}

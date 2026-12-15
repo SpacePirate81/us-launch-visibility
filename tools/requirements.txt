@@ -1,0 +1,8 @@
+numpy==2.3.5
+scipy==1.18.1
+matplotlib==3.10.9
+pyproj==3.7.2
+shapely==2.2.0
+rasterio==1.5.2
+basemap==2.0.0
+basemap-data==2.0.0

@@ -1,0 +1,15 @@
+{
+ "image": "relief.png",
+ "bounds": [
+  [
+   23.0,
+   -126.0
+  ],
+  [
+   50.0,
+   -65.0
+  ]
+ ],
+ "projection": "Web Mercator (EPSG:3857), north up",
+ "source": "USGS 100-Meter Resolution Elevation of the Conterminous United States (resampled to 1 km)"
+}
