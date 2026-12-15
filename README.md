@@ -10,6 +10,57 @@ Each ring stops where mountains block the view from the ground. Four ways to use
 
 All of them use the same ring shapes from `data/rings-day.geojson` and `data/rings-twilight.geojson`.
 
+## How to open the maps
+
+There are three ways to open the maps. Each one shows the same Daytime and Twilight rings.
+
+### 1. uMap (runs on OpenStreetMap)
+
+OpenStreetMap itself doesn't host custom maps, so the OpenStreetMap version runs on uMap, a free map site built on OpenStreetMap. It works in any browser, including on a phone.
+
+1. Download [`data/us-launch-visibility.umap`](data/us-launch-visibility.umap): open it on GitHub and tap the **Download raw file** button.
+2. Go to [umap.openstreetmap.fr](https://umap.openstreetmap.fr/en/) and click **Create a map**. The new map opens in edit mode. You don't need an account.
+3. On the right side, click **Import data** (the upload icon), or press Ctrl+I.
+4. Choose the `us-launch-visibility.umap` file. If the format isn't picked for you, choose **umap** in the format list.
+5. Click the button at the bottom of the panel to bring the data in. The map takes the name "Where you can see a US launch" and gets four layers: Daytime rings, Twilight rings (hidden at start), Launch sites, and Contours every 1,000 m (hidden at start).
+6. Click **Save**. If you made the map without an account, uMap shows a secret edit link at the top of the screen. Copy it and keep it, because it's the only way back in to edit the map. You can find it again under the key icon on the right.
+
+To switch to Twilight, open the layers list and turn Twilight rings on and Daytime rings off. uMap can't hold an image layer, so the shaded relief is only on the web map. Both ring layers use the darker daytime colors in uMap, because uMap shows standard light map tiles.
+
+### 2. Google Earth
+
+Download [`kml/us-launch-visibility.kmz`](kml/us-launch-visibility.kmz) first (open it on GitHub and tap **Download raw file**).
+
+**On the web (computer):**
+1. Go to [earth.google.com](https://earth.google.com/) and sign in.
+2. Click **New**, then **Import file**, then **Upload from device**, and pick the KMZ.
+3. When Google Earth asks **How do you want to add this data?**, choose **Map features** and click **Import**.
+
+To view it without adding it to a project: on the home screen, click **Open local KML editor** at the bottom left, then **Open KML from device**.
+
+**On a phone or tablet (Google Earth app):**
+1. Tap **New**.
+2. Tap **Import file to project from device** and pick the KMZ.
+3. Choose **Map features**, tap **Import**, then tap **Back** to see the map.
+
+**Google Earth Pro (desktop app):**
+1. Click **File**, then **Open**, and pick the KMZ.
+2. It shows up under **Temporary Places**. To keep it, drag it into **My Places** and use **File** > **Save** > **Save My Places**.
+
+The KMZ has a **Daytime** folder and a **Twilight** folder. Daytime is on at start. Tick Twilight and untick Daytime to switch. Each site has its own folder inside, so you can turn single sites on and off too. The rings are clamped to the ground, so they lie over Google Earth's own 3D terrain. Google Earth can't draw dashed lines, so each planned ring is drawn as a chain of 12 km dashes with 8 km gaps.
+
+### 3. Web map (GitHub Pages)
+
+GitHub Pages can serve the web map from this repository at a web address, with nothing to install.
+
+1. On the repository page, click **Settings** (the gear tab at the end of the tab row).
+2. In the left sidebar, under **Code, planning, and automation**, click **Pages**.
+3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+4. In the branch list that shows **None**, pick **main**. Leave the folder as **/ (root)**.
+5. Click **Save**.
+
+It can take up to 10 minutes to publish. Then the map opens at **https://spacepirate81.github.io/us-launch-visibility/**, and a **Visit site** button appears at the top of the Pages settings. The web map only loads once the built files (the `dist/` folder, made by `npm run build`) are in the repository.
+
 ## What the map shows
 
 | On the map | Daytime | Twilight |
@@ -80,14 +131,6 @@ npx esbuild --servedir=.   # or any static file server, then open index.html
 `npm run serve` rebuilds on each page load while you work. The page reads the files in `data/` at load time and checks them before drawing, so a broken data file shows an error instead of a wrong map.
 
 To publish with GitHub Pages, build first and publish the repository root with `index.html`, `dist/` and `data/`.
-
-## Open it in uMap
-
-Create a map at umap.openstreetmap.fr, choose **Import data**, pick `data/us-launch-visibility.umap` and import it as a uMap file. It brings in four layers: Daytime rings, Twilight rings (hidden at start), Launch sites, and Contours every 1,000 m (hidden at start). uMap can't hold an image layer, so the shaded relief stays on the web map. Both ring layers use the darker daytime colors in uMap, because uMap shows standard light map tiles.
-
-## Open it in Google Earth
-
-Open `kml/us-launch-visibility.kmz` in Google Earth on the web, on a phone or on a computer. Daytime is on at start; tick Twilight to switch. The rings are clamped to the ground, so they lie over Google Earth's own 3D terrain. Google Earth can't draw dashed lines, so each planned ring is drawn as a chain of 12 km dashes with 8 km gaps.
 
 ## Rebuild the data
 
